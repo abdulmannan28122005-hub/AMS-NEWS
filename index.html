@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>AMS NEWS - International News</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #111;
+    }
+
+    header {
+      background: #0b1f3a;
+      color: white;
+      padding: 18px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 32px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin-top: 5px;
+      color: #cbd5e1;
+    }
+
+    nav {
+      background: #071426;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 5px;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 9px 13px;
+      font-size: 14px;
+      border-radius: 5px;
+    }
+
+    nav a:hover {
+      background: #1d4ed8;
+    }
+
+    .breaking {
+      background: #d90429;
+      color: white;
+      padding: 10px 15px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+
+    .section-title {
+      border-left: 5px solid #d90429;
+      padding-left: 10px;
+      margin-bottom: 15px;
+      font-size: 24px;
+    }
+
+    .featured {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 25px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    .featured img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .featured-content {
+      padding: 18px;
+    }
+
+    .featured h2 {
+      font-size: 27px;
+      margin-bottom: 10px;
+    }
+
+    .featured p {
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 9px;
+      overflow: hidden;
+      box-shadow: 0 2px 7px rgba(0,0,0,0.08);
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 14px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      line-height: 1.4;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: #666;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .category {
+      color: #d90429;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    footer {
+      margin-top: 40px;
+      background: #071426;
+      color: #bbb;
+      text-align: center;
+      padding: 25px;
+    }
+
+    footer strong {
+      color: white;
+    }
+
+    @media (max-width: 750px) {
+      .news-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .featured img {
+        height: 220px;
+      }
+
+      .featured h2 {
+        font-size: 22px;
+      }
+
+      header h1 {
+        font-size: 27px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>AMS NEWS</h1>
+    <p>International News • World • Business • Technology</p>
+  </header>
+
+  <nav>
+    <a href="#">HOME</a>
+    <a href="#">WORLD</a>
+    <a href="#">USA</a>
+    <a href="#">EUROPE</a>
+    <a href="#">ASIA</a>
+    <a href="#">BUSINESS</a>
+    <a href="#">TECH</a>
+    <a href="#">SPORTS</a>
+  </nav>
+
+  <div class="breaking">
+    🔴 BREAKING NEWS — Latest International Updates
+  </div>
+
+  <main class="container">
+
+    <h2 class="section-title">Top Story</h2>
+
+    <article class="featured">
+      <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c"
+           alt="International News">
+
+      <div class="featured-content">
+        <div class="category">WORLD NEWS</div>
+
+        <h2>Latest International News and Global Updates</h2>
+
+        <p>
+          Stay updated with the latest developments from around the world.
+          AMS NEWS brings important international stories, global events,
+          business and technology updates in one place.
+        </p>
+      </div>
+    </article>
+
+    <h2 class="section-title">Latest News</h2>
+
+    <div class="news-grid">
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2"
+             alt="World News">
+
+        <div class="card-content">
+          <div class="category">WORLD</div>
+          <h3>Global leaders discuss major international developments</h3>
+          <p>Latest updates and important events from around the world.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e"
+             alt="Business News">
+
+        <div class="card-content">
+          <div class="category">BUSINESS</div>
+          <h3>Global markets and business news make headlines</h3>
+          <p>Important financial and economic developments from around the world.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475"
+             alt="Technology News">
+
+        <div class="card-content">
+          <div class="category">TECHNOLOGY</div>
+          <h3>New technology continues to change the world</h3>
+          <p>Discover the latest technology stories and digital trends.</p>
+        </div>
+      </article>
+
+    </div>
+
+  </main>
+
+  <footer>
+    <p><strong>AMS NEWS</strong></p>
+    <p>International News & Global Updates</p>
+    <p>© 2026 AMS NEWS. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
